@@ -512,3 +512,33 @@ body.nl-popup-lock{overflow:hidden;}
 .nl-popup h3{font-size:21px;margin:10px 0 10px;}
 .nl-popup p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0 0 20px;}
 @media(max-width:480px){.nl-popup{padding:32px 24px;}}
+/* Harmonize the embedded Kit/ConvertKit newsletter form with site brand styling */
+.formkit-form .formkit-input{
+  font-family:'DM Sans',sans-serif !important;
+  font-size:14px !important;
+  padding:14px 16px !important;
+  border-radius:8px !important;
+  border:1px solid var(--circle) !important;
+  color:var(--ink) !important;
+  margin-bottom:12px !important;
+  transition:border-color 0.2s ease !important;
+}
+.formkit-form .formkit-input:focus{
+  border-color:var(--mocha) !important;
+  outline:none !important;
+}
+.formkit-form .formkit-input::placeholder{color:var(--ink-soft) !important;}
+.formkit-form .formkit-submit{
+  font-family:'DM Sans',sans-serif !important;
+  font-size:12px !important;
+  font-weight:700 !important;
+  letter-spacing:0.08em !important;
+  text-transform:uppercase !important;
+  padding:14px 26px !important;
+  border-radius:8px !important;
+  background:var(--mocha) !important;
+  color:var(--white) !important;
+  border:none !important;
+  transition:background 0.2s ease !important;
+}
+.formkit-form .formkit-submit:hover{background:var(--mocha-dark,var(--dark-brown)) !important;}
