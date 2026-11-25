@@ -129,6 +129,22 @@
   </div>
 </section>
 
+<section style="padding:0 0 64px;">
+  <div class="wrap" style="max-width:620px;">
+    <div class="cal-upcoming" style="background:var(--white);border:1px solid var(--circle);border-radius:10px;padding:30px 32px;">
+      <div class="cal-upcoming-label">Next Up</div>
+      <ul class="cal-upcoming-list" id="speaking-upcoming-list">
+        <li class="cal-upcoming-empty">Loading...</li>
+      </ul>
+    </div>
+    <p style="text-align:center;margin-top:24px;">
+      <a href="/events/" class="text-link-arrow" style="justify-content:center;">See Full Events Calendar &rarr;</a>
+    </p>
+  </div>
+</section>
+<script src="/js/events-data.js"></script>
+<script>window.AH_renderUpcoming && window.AH_renderUpcoming('speaking-upcoming-list', 3);</script>
+
 <section class="practice-gallery">
   <div class="wrap">
     <div class="eyebrow" style="text-align:center;">On Stage</div>
