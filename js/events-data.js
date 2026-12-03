@@ -135,12 +135,70 @@
     "link": "https://eudemonia.net/"
   },
   {
+    "name": "Ultralight Conversation (Podcast)",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-11-10",
+    "end": "2026-11-10",
+    "link": null
+  },
+  {
     "name": "SDPA",
     "tag": "Speaking",
     "loc": "West Palm Beach, FL",
     "start": "2026-11-14",
     "end": "2026-11-14",
-    "link": "https://web.cvent.com/event/fb8ff296-35b8-4612-95bb-78b50a2d7d07/summary"
+    "link": "https://web.cvent.com/event/fb8ff296-35b8-4612-95bb-78b50a2d7d07/summary",
+    "ig": "https://www.instagram.com/p/Df550hFk1Gs/"
+  },
+  {
+    "name": "Dr. Shannon Trotter Podcast",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-11-14",
+    "end": "2026-11-14",
+    "time": "4:00 AM (Manila time)",
+    "link": null
+  },
+  {
+    "name": "Longevity with Dr. Poonam Desai (Podcast)",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-11-19",
+    "end": "2026-11-19",
+    "link": "https://podcasts.apple.com/ph/podcast/does-red-light-therapy-actually-work-a-doctors/id1873840902?i=1000802932486"
+  },
+  {
+    "name": "Skincredible Podcast (Dr. Lisa Swanson)",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-11-21",
+    "end": "2026-11-21",
+    "link": "https://youtu.be/3A0T3RlDhQc"
+  },
+  {
+    "name": "Everyday Wellness Podcast (Cynthia Thurlow)",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "link": null
+  },
+  {
+    "name": "CLD Faculty Lecture",
+    "tag": "Speaking",
+    "loc": "TBD",
+    "start": "2026-12-08",
+    "end": "2026-12-08",
+    "link": null
+  },
+  {
+    "name": "Dr. Darshan Shah Podcast",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2026-12-11",
+    "end": "2026-12-11",
+    "link": null
   },
   {
     "name": "MedSpa Pro Sponsored Talk",
@@ -159,6 +217,14 @@
     "link": "https://www.a4m.com/longevity-fest-2026/index.html#programs"
   },
   {
+    "name": "Dr. Jordan Emont Podcast",
+    "tag": "Speaking",
+    "loc": "Virtual",
+    "start": "2027-01-08",
+    "end": "2027-01-08",
+    "link": null
+  },
+  {
     "name": "Science of Skin Longevity",
     "tag": "Speaking",
     "loc": "Scottsdale, AZ",
@@ -173,6 +239,22 @@
     "start": "2027-03-19",
     "end": "2027-03-23",
     "link": "https://www.aad.org/member/meetings-education/am27"
+  },
+  {
+    "name": "AMSPA 2027",
+    "tag": "Speaking",
+    "loc": "TBD",
+    "start": "2027-04-17",
+    "end": "2027-04-17",
+    "link": null
+  },
+  {
+    "name": "Genesis 2027",
+    "tag": "Conference",
+    "loc": "TBD",
+    "start": "2027-06-18",
+    "end": "2027-06-19",
+    "link": null
   }
 ];
 
