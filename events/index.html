@@ -1342,7 +1342,14 @@
   var monthLabel = document.getElementById('cal-month-label');
   var prevBtn = document.getElementById('cal-prev');
   var nextBtn = document.getElementById('cal-next');
-  var currentIndex = MONTH_ORDER.findIndex(function(m){ return m.key === 'oct26'; });
+  var now = new Date();
+  var monthAbbrs = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+  var currentKey = monthAbbrs[now.getMonth()] + String(now.getFullYear()).slice(-2);
+  var currentIndex = MONTH_ORDER.findIndex(function(m){ return m.key === currentKey; });
+  if (currentIndex === -1) {
+    // Outside the predefined range: clamp to the nearest end instead of defaulting to a fixed month.
+    currentIndex = (now.getFullYear() < 2026) ? 0 : MONTH_ORDER.length - 1;
+  }
 
   function showMonth(index){
     currentIndex = index;
