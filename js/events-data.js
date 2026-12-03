@@ -5,7 +5,8 @@
     "loc": "Virtual",
     "start": "2026-04-24",
     "end": "2026-04-24",
-    "link": "https://podcasts.apple.com/us/podcast/derms-on-drugs/id1793832955?i=1000763415536"
+    "link": "https://podcasts.apple.com/us/podcast/derms-on-drugs/id1793832955?i=1000763415536",
+    "linkLabel": "Listen to Podcast"
   },
   {
     "name": "Above and Beyond Dermatology (Podcast)",
@@ -13,7 +14,8 @@
     "loc": "Virtual",
     "start": "2026-05-04",
     "end": "2026-05-04",
-    "link": "https://podcasts.apple.com/us/podcast/above-beyond-dermatology/id1723427074?i=1000766054159"
+    "link": "https://podcasts.apple.com/us/podcast/above-beyond-dermatology/id1723427074?i=1000766054159",
+    "linkLabel": "Listen to Podcast"
   },
   {
     "name": "Plated",
@@ -140,7 +142,8 @@
     "loc": "Virtual",
     "start": "2026-11-10",
     "end": "2026-11-10",
-    "link": null
+    "link": "/blog/#ultralight-sunita",
+    "linkLabel": "Watch on Blog"
   },
   {
     "name": "SDPA",
@@ -166,7 +169,8 @@
     "loc": "Virtual",
     "start": "2026-11-19",
     "end": "2026-11-19",
-    "link": "https://podcasts.apple.com/ph/podcast/does-red-light-therapy-actually-work-a-doctors/id1873840902?i=1000802932486"
+    "link": "https://podcasts.apple.com/ph/podcast/does-red-light-therapy-actually-work-a-doctors/id1873840902?i=1000802932486",
+    "linkLabel": "Listen to Podcast"
   },
   {
     "name": "Skincredible Podcast (Dr. Lisa Swanson)",
@@ -174,7 +178,8 @@
     "loc": "Virtual",
     "start": "2026-11-21",
     "end": "2026-11-21",
-    "link": "https://youtu.be/3A0T3RlDhQc"
+    "link": "https://youtu.be/3A0T3RlDhQc",
+    "linkLabel": "Watch Podcast"
   },
   {
     "name": "Everyday Wellness Podcast (Cynthia Thurlow)",
