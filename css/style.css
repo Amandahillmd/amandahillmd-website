@@ -135,6 +135,12 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 .bio-credential-line img{border-radius:50%;flex-shrink:0;}
 .bio-credential-line span{font-family:'Fraunces',serif;font-weight:600;font-size:16px;color:var(--ink);}
 .credentials{padding:8px 0 64px;background:var(--offwhite);}
+.credential-badges-row{display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;gap:44px;max-width:900px;margin:0 auto 44px;padding-bottom:40px;border-bottom:1px solid var(--circle);}
+.credential-badge{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:150px;text-align:center;}
+.credential-badge-circle{width:76px;height:76px;border-radius:50%;background:var(--white);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 0 0 1px var(--circle);flex-shrink:0;padding:11px;box-sizing:border-box;}
+.credential-badge-circle img{width:100%;height:100%;object-fit:contain;}
+.credential-badge-label{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--ink-soft);}
+@media(max-width:700px){.credential-badges-row{gap:28px;margin-bottom:32px;padding-bottom:28px;}.credential-badge-circle{width:64px;height:64px;}}
 .credentials-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:900px;margin:0 auto;}
 .credentials-col h4{font-family:'Fraunces',serif;font-weight:600;font-size:15px;color:var(--mocha);margin:0 0 16px;text-transform:uppercase;letter-spacing:0.08em;}
 .credentials-col ul{list-style:none;padding:0;margin:0;}
@@ -438,6 +444,9 @@ footer{background:var(--offwhite);padding:56px 0 0;}
 .foot-bottom .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;font-size:12px;flex-wrap:wrap;gap:10px;}
 .foot-bottom a{text-decoration:none;color:rgba(255,255,255,0.85);margin-left:22px;}
 .foot-badge{display:flex;align-items:center;gap:10px;}
+.foot-legal-links{display:flex;align-items:center;gap:8px;font-size:12px;}
+.foot-legal-links a{margin-left:0;}
+.foot-legal-links .sep{opacity:0.5;}
 .foot-badge img{width:40px;height:40px;border-radius:50%;display:block;}
 @media (max-width:900px){ .foot-grid{grid-template-columns:1fr 1fr;row-gap:36px;} }
 @media (max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
