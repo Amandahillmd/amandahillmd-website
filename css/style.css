@@ -620,7 +620,7 @@ body.nl-popup-lock{overflow:hidden;}
 .bio-story-head{margin-bottom:24px;}
 .bio-story-head .eyebrow{margin-bottom:14px;}
 .bio-story-head h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,3.8vw,42px);letter-spacing:0.01em;text-transform:uppercase;line-height:1.1;margin:0;color:var(--ink);}
-.bio-story-script{font-family:'Alex Brush',cursive;font-size:clamp(32px,4.6vw,48px);color:var(--mocha);line-height:1;margin:0 0 20px;display:block;}
+.bio-story-script{font-family:'Alex Brush',cursive;font-size:clamp(48px,7vw,78px);color:var(--mocha);line-height:0.9;margin:-6px 0 22px;display:block;}
 .bio-photo-lg{position:relative;}
 .bio-photo-caption{position:absolute;left:22px;bottom:22px;z-index:2;background:var(--dark-brown);color:var(--white);padding:12px 18px;border-radius:10px;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;line-height:1.55;box-shadow:0 12px 28px rgba(0,0,0,0.25);}
 .bio-values-row{display:grid;grid-template-columns:1fr 1fr;margin-top:32px;border-top:1px solid var(--circle);}
