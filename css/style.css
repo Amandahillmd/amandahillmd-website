@@ -307,12 +307,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 @media (max-width:860px){ .bio-2col{flex-direction:column;} .bio-photo-sm{max-width:100%;flex-basis:auto;} .bio-photo-sm img{min-height:260px;} .bio-mid{padding:32px 28px;} }
 
 /* NEWSLETTER */
-.newsletter{background:var(--cream);padding:72px 0;max-width:none;margin:0;border-radius:0;border-top:1px solid var(--circle);border-bottom:1px solid var(--circle);}
-.newsletter .nl-wrap{max-width:560px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;padding:0 40px;}
-.nl-icon{width:48px;height:48px;border-radius:50%;background:var(--mocha);color:var(--white);display:flex;align-items:center;justify-content:center;margin-bottom:20px;flex-shrink:0;}
-.nl-copy{display:flex;flex-direction:column;align-items:center;}
-.nl-copy h2{font-size:clamp(22px,2.6vw,28px);margin:12px 0 14px;}
-.nl-copy p{font-size:14.5px;color:var(--ink-soft);margin-bottom:26px;max-width:46ch;}
+.newsletter{background:var(--offwhite);padding:88px 0;max-width:none;margin:0;border-radius:0;border-top:1px solid var(--circle);border-bottom:1px solid var(--circle);}
+.newsletter .nl-wrap{max-width:640px;margin:0 auto;text-align:left;padding:0 40px;}
+.nl-copy{display:flex;flex-direction:column;align-items:flex-start;}
+.nl-copy .eyebrow{margin-bottom:18px;}
+.nl-copy h2{font-weight:500;font-size:clamp(22px,2.9vw,32px);line-height:1.35;margin:0 0 30px;color:var(--ink);max-width:30ch;}
+.nl-copy #nl-form-wrap{width:100%;max-width:480px;}
+.nl-terms{font-size:12.5px;color:var(--ink-soft);margin:16px 0 0;}
+.nl-terms a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px;}
+.nl-terms a:hover{color:var(--mocha);}
 form.signup-form{max-width:640px;width:100%;}
 .form-row{display:flex;gap:12px;margin-bottom:12px;align-items:stretch;}
 form.signup-form input{
@@ -544,36 +547,51 @@ body.nl-popup-lock{overflow:hidden;}
 .nl-popup h3{font-size:21px;margin:10px 0 10px;}
 .nl-popup p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0 0 20px;}
 @media(max-width:480px){.nl-popup{padding:32px 24px;}}
-/* Harmonize the embedded Kit/ConvertKit newsletter form with site brand styling */
-.formkit-form .formkit-input{
-  font-family:'DM Sans',sans-serif !important;
-  font-size:14px !important;
-  padding:14px 16px !important;
-  border-radius:8px !important;
+/* Harmonize the embedded Kit/ConvertKit newsletter form with site brand styling: one pill-shaped bar, input on the left, arrow button on the right */
+.formkit-form .formkit-fields{
+  display:flex !important;
+  align-items:center !important;
+  background:var(--white) !important;
   border:1px solid var(--circle) !important;
-  color:var(--ink) !important;
-  margin-bottom:12px !important;
+  border-radius:999px !important;
+  padding:6px 6px 6px 22px !important;
+  gap:10px !important;
   transition:border-color 0.2s ease !important;
 }
-.formkit-form .formkit-input:focus{
-  border-color:var(--mocha) !important;
-  outline:none !important;
+.formkit-form .formkit-fields:focus-within{border-color:var(--mocha) !important;}
+.formkit-form .formkit-field{flex:1 1 auto !important;}
+.formkit-form .formkit-input{
+  font-family:'DM Sans',sans-serif !important;
+  font-size:14.5px !important;
+  padding:10px 0 !important;
+  border:none !important;
+  background:transparent !important;
+  color:var(--ink) !important;
+  margin:0 !important;
+  width:100% !important;
 }
+.formkit-form .formkit-input:focus{outline:none !important;}
 .formkit-form .formkit-input::placeholder{color:var(--ink-soft) !important;}
 .formkit-form .formkit-submit{
-  font-family:'DM Sans',sans-serif !important;
-  font-size:12px !important;
-  font-weight:700 !important;
-  letter-spacing:0.08em !important;
-  text-transform:uppercase !important;
-  padding:14px 26px !important;
-  border-radius:8px !important;
+  flex:none !important;
+  width:40px !important;
+  height:40px !important;
+  padding:0 !important;
+  margin:0 !important;
+  border-radius:50% !important;
   background:var(--mocha) !important;
   color:var(--white) !important;
   border:none !important;
+  font-size:0 !important;
+  line-height:1 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
   transition:background 0.2s ease !important;
 }
+.formkit-form .formkit-submit::after{content:"\2192";font-size:17px !important;}
 .formkit-form .formkit-submit:hover{background:var(--mocha-dark,var(--dark-brown)) !important;}
+@media (max-width:480px){.formkit-form .formkit-fields{padding-left:18px;}}
 
 /* Blog page: article card grid */
 .blog-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:880px;margin:0 auto;}
