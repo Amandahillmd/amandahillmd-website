@@ -266,8 +266,18 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 .hero-caption .hero-caption-name{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:15px;letter-spacing:0.02em;margin-bottom:4px;}
 .hero-caption .hero-caption-line{display:block;font-size:10.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:rgba(255,255,255,0.78);line-height:1.5;}
 @media (max-width:640px){ .hero-caption{right:16px;bottom:16px;padding:10px 14px;} .hero-caption .hero-caption-name{font-size:13px;} .hero-caption .hero-caption-line{font-size:9.5px;} }
+.hero-mobile-media{display:none;}
+.hero-caption-mobile{display:none;}
 @media (max-width:760px){
-  .hero-copy{background:linear-gradient(180deg, var(--offwhite) 0%, var(--offwhite) 60%, rgba(250,248,245,0.85) 80%, rgba(250,248,245,0) 100%);padding:28px 6vw 18px;margin:0 -6vw -18px;border-radius:0;}
+  .hero{background-image:none;display:block;min-height:0;}
+  .hero-mobile-media{display:block;position:relative;}
+  .hero-mobile-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;}
+  .hero-caption-desktop{display:none;}
+  .hero-caption-mobile{display:block;position:absolute;right:16px;bottom:16px;padding:10px 14px;}
+  .hero-caption-mobile .hero-caption-name{font-size:13px;}
+  .hero-caption-mobile .hero-caption-line{font-size:9.5px;}
+  .hero .wrap{padding:28px 6vw 32px;}
+  .hero-copy{max-width:none;}
 }
 
 
@@ -449,6 +459,10 @@ footer{background:var(--offwhite);padding:56px 0 0;}
 .foot-col a:hover{color:var(--mocha);}
 .foot-social{display:flex;gap:12px;margin-top:16px;}
 .foot-social a{width:32px;height:32px;border:1px solid var(--circle);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;text-decoration:none;color:var(--ink-soft);}
+.foot-address{margin-bottom:8px;}
+.foot-link-line{display:block;font-size:13px;color:var(--ink-soft);margin-bottom:6px;text-decoration:none;}
+.foot-link-line:hover{color:var(--mocha);}
+
 .foot-bottom{background:var(--dark-brown);color:rgba(255,255,255,0.85);max-width:none;margin:0;border-radius:0;}
 .foot-bottom .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 40px;font-size:12px;flex-wrap:wrap;gap:10px;}
 .foot-bottom a{text-decoration:none;color:rgba(255,255,255,0.85);margin-left:22px;}

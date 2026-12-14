@@ -160,7 +160,6 @@
     "loc": "Virtual",
     "start": "2026-11-14",
     "end": "2026-11-14",
-    "time": "4:00 AM (Manila time)",
     "link": null
   },
   {
@@ -169,7 +168,7 @@
     "loc": "Virtual",
     "start": "2026-11-19",
     "end": "2026-11-19",
-    "link": "https://podcasts.apple.com/ph/podcast/does-red-light-therapy-actually-work-a-doctors/id1873840902?i=1000802932486",
+    "link": "https://podcasts.apple.com/us/podcast/does-red-light-therapy-actually-work-a-doctors/id1873840902?i=1000802932486",
     "linkLabel": "Listen to Podcast"
   },
   {
