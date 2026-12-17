@@ -885,21 +885,22 @@ body.nl-popup-lock{overflow:hidden;}
 
 /* On Stage speaking (home page) */
 .stage-grid-section{padding:72px 0;background:var(--offwhite);}
-.stage-carousel-track{display:flex;align-items:center;gap:22px;max-width:640px;margin:0 auto;}
-.stage-carousel-viewport{flex:1;overflow:hidden;}
-.stage-carousel-slides{display:flex;transition:transform 0.45s ease;}
-.stage-slide{flex:0 0 100%;max-width:100%;}
+.stage-carousel-track{display:flex;align-items:center;gap:14px;}
+.stage-carousel-viewport{flex:1;overflow-x:auto;scroll-behavior:smooth;scroll-snap-type:x mandatory;scrollbar-width:none;-ms-overflow-style:none;}
+.stage-carousel-viewport::-webkit-scrollbar{display:none;}
+.stage-carousel-slides{display:flex;gap:24px;}
+.stage-slide{flex:0 0 calc(25% - 18px);scroll-snap-align:start;}
 .stage-card-img{border-radius:12px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 8px 28px rgba(26,21,18,0.08);margin-bottom:16px;}
 .stage-card-img img{display:block;width:100%;height:100%;object-fit:cover;}
-.stage-slide h3{font-size:19px;margin-bottom:4px;}
-.stage-card-date{font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--mocha);margin-bottom:10px;}
-.stage-card-desc{font-size:14px;line-height:1.6;color:var(--ink-soft);margin:0;}
-.stage-nav{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--circle);background:var(--white);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(26,21,18,0.08);transition:background 0.2s ease,color 0.2s ease;}
+.stage-slide h3{font-size:18px;margin-bottom:4px;}
+.stage-card-date{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.07em;text-transform:uppercase;color:var(--mocha);margin-bottom:9px;}
+.stage-card-desc{font-size:13.5px;line-height:1.6;color:var(--ink-soft);margin:0;}
+.stage-nav{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--circle);background:var(--white);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(26,21,18,0.08);transition:background 0.2s ease,color 0.2s ease,opacity 0.2s ease;}
 .stage-nav:hover{background:var(--mocha);color:var(--white);}
-.stage-dots{display:flex;justify-content:center;gap:9px;margin-top:26px;}
-.stage-dot{width:8px;height:8px;border-radius:50%;background:var(--circle);border:none;padding:0;cursor:pointer;}
-.stage-dot.is-active{background:var(--mocha);}
-@media(max-width:700px){
-  .stage-carousel-track{gap:10px;max-width:100%;}
+.stage-nav:disabled{opacity:0.35;cursor:default;background:var(--white);color:var(--ink);}
+@media(max-width:1000px){ .stage-slide{flex-basis:calc(50% - 12px);} }
+@media(max-width:620px){
+  .stage-slide{flex-basis:84%;}
+  .stage-carousel-track{gap:8px;}
   .stage-nav{width:36px;height:36px;font-size:18px;}
 }
