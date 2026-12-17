@@ -912,7 +912,7 @@ body.nl-popup-lock{overflow:hidden;}
 .page-header-contact .wrap{position:relative;z-index:1;}
 
 .page-header-events{position:relative;background:var(--cream);}
-.page-header-events::before{content:"";position:absolute;inset:0;background-image:url('/images/events-bg-texture.webp');background-size:cover;background-position:center;opacity:0.22;}
+.page-header-events::before{content:"";position:absolute;inset:0;background-image:url('/images/events-bg-texture.webp');background-size:cover;background-position:center;opacity:0.4;}
 .page-header-events::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(240,235,231,0.55) 0%,rgba(240,235,231,0.85) 100%);}
 .page-header-events .wrap{position:relative;z-index:1;}
 
