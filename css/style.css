@@ -624,6 +624,19 @@ body.nl-popup-lock{overflow:hidden;}
 /* Resources page: podcast/webinar cover cards (torn-paper poster look in the site's warm-neutral
    brand palette) and the click-through detail modal */
 .resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:6px;}
+
+/* FEATURES / PRESS — cards, Amanda brand palette */
+.press-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:6px;}
+.press-card{display:block;background:var(--offwhite);border:1px solid var(--circle);border-radius:14px;padding:30px 28px 26px;text-decoration:none;transition:border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;}
+.press-card:hover{border-color:var(--mocha);box-shadow:0 10px 28px rgba(26,21,18,0.08);transform:translateY(-2px);}
+.press-card-pub{font-family:'DM Sans',sans-serif;font-weight:800;font-size:19px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mocha-dark);}
+.press-card-divider{width:28px;height:2px;background:var(--highlight-divider,var(--mocha));opacity:0.55;margin:14px 0 18px;}
+.press-card-headline{font-family:'Fraunces',serif;font-weight:500;font-size:19px;line-height:1.35;color:var(--ink);margin-bottom:14px;}
+.press-card-meta{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:18px;}
+.press-card-link{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--mocha-dark);text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;gap:4px;}
+.press-card-link span{text-decoration:none;}
+@media (max-width:860px){ .press-grid{grid-template-columns:1fr;} }
+
 .resource-card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;cursor:pointer;background:var(--mocha);box-shadow:0 10px 30px rgba(26,21,18,0.1);transition:box-shadow 0.25s ease,transform 0.25s ease;}
 .resource-card:hover,.resource-card:focus-visible{box-shadow:0 16px 40px rgba(26,21,18,0.16);transform:translateY(-3px);}
 .resource-card:hover .resource-card-photo{transform:scale(1.04);}
