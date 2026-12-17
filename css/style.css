@@ -885,12 +885,21 @@ body.nl-popup-lock{overflow:hidden;}
 
 /* On Stage speaking (home page) */
 .stage-grid-section{padding:72px 0;background:var(--offwhite);}
-.stage-grid{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px;}
+.stage-carousel-track{display:flex;align-items:center;gap:22px;max-width:640px;margin:0 auto;}
+.stage-carousel-viewport{flex:1;overflow:hidden;}
+.stage-carousel-slides{display:flex;transition:transform 0.45s ease;}
+.stage-slide{flex:0 0 100%;max-width:100%;}
 .stage-card-img{border-radius:12px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 8px 28px rgba(26,21,18,0.08);margin-bottom:16px;}
-.stage-card-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease;}
-.stage-card:hover .stage-card-img img{transform:scale(1.04);}
-.stage-card h3{font-size:19px;margin-bottom:4px;}
+.stage-card-img img{display:block;width:100%;height:100%;object-fit:cover;}
+.stage-slide h3{font-size:19px;margin-bottom:4px;}
 .stage-card-date{font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--mocha);margin-bottom:10px;}
 .stage-card-desc{font-size:14px;line-height:1.6;color:var(--ink-soft);margin:0;}
-@media(max-width:860px){ .stage-grid{grid-template-columns:1fr 1fr;} }
-@media(max-width:600px){ .stage-grid{grid-template-columns:1fr;} }
+.stage-nav{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:1px solid var(--circle);background:var(--white);color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(26,21,18,0.08);transition:background 0.2s ease,color 0.2s ease;}
+.stage-nav:hover{background:var(--mocha);color:var(--white);}
+.stage-dots{display:flex;justify-content:center;gap:9px;margin-top:26px;}
+.stage-dot{width:8px;height:8px;border-radius:50%;background:var(--circle);border:none;padding:0;cursor:pointer;}
+.stage-dot.is-active{background:var(--mocha);}
+@media(max-width:700px){
+  .stage-carousel-track{gap:10px;max-width:100%;}
+  .stage-nav{width:36px;height:36px;font-size:18px;}
+}
