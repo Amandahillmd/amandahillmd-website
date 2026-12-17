@@ -234,6 +234,7 @@
     "loc": "Scottsdale, AZ",
     "start": "2027-02-19",
     "end": "2027-02-21",
+    "topic": "Feb 19: moderating (9:00\u201311:35 AM) & on the panel (2:20\u20132:40 PM) \u00b7 Feb 20: Timeline sponsored talk & \u201cEpigenetic Clocks\u201d talk",
     "link": "https://scienceofskinsummit.com/longevity/"
   },
   {
@@ -245,19 +246,111 @@
     "link": "https://www.aad.org/member/meetings-education/am27"
   },
   {
-    "name": "AMSPA 2027",
+    "name": "AmSpa Medical Spa Show",
     "tag": "Speaking",
-    "loc": "TBD",
+    "loc": "Las Vegas, NV",
     "start": "2027-04-17",
     "end": "2027-04-17",
+    "time": "10:00\u201310:30 AM",
+    "topic": "Beautyspan",
     "link": null
   },
   {
     "name": "Genesis 2027",
     "tag": "Conference",
-    "loc": "TBD",
+    "loc": "Fort Lauderdale, FL",
     "start": "2027-06-18",
     "end": "2027-06-19",
+    "topic": "Invited, awaiting reply",
+    "link": null
+  },
+  {
+    "name": "Michigan Derm PA",
+    "tag": "Speaking",
+    "loc": "Troy, MI",
+    "start": "2027-03-20",
+    "end": "2027-03-20",
+    "link": null
+  },
+  {
+    "name": "A4M Longevity SpringFest",
+    "tag": "Conference",
+    "loc": "West Palm Beach, FL",
+    "start": "2027-04-09",
+    "end": "2027-04-10",
+    "topic": "To check \u2014 abstract call is closed",
+    "link": null
+  },
+  {
+    "name": "AACE Annual Meeting",
+    "tag": "Conference",
+    "loc": "San Diego, CA",
+    "start": "2027-05-14",
+    "end": "2027-05-16",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "Music City SCALE",
+    "tag": "Conference",
+    "loc": "Nashville, TN",
+    "start": "2027-05-19",
+    "end": "2027-05-23",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "ACOG Annual Meeting",
+    "tag": "Conference",
+    "loc": "Los Angeles, CA",
+    "start": "2027-05-21",
+    "end": "2027-05-23",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "American Aging Association (AGE)",
+    "tag": "Conference",
+    "loc": "Virginia Beach, VA",
+    "start": "2027-05-23",
+    "end": "2027-05-26",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "IFM Annual International Conference",
+    "tag": "Conference",
+    "loc": "San Diego, CA",
+    "start": "2027-06-02",
+    "end": "2027-06-05",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "The Menopause Society Annual Meeting",
+    "tag": "Conference",
+    "loc": "Denver (Aurora), CO",
+    "start": "2027-09-14",
+    "end": "2027-09-18",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "ASDS Annual Meeting",
+    "tag": "Conference",
+    "loc": "Chicago, IL",
+    "start": "2027-10-14",
+    "end": "2027-10-17",
+    "topic": "To check",
+    "link": null
+  },
+  {
+    "name": "FIGO World Congress",
+    "tag": "Conference",
+    "loc": "Montr\u00e9al, Canada",
+    "start": "2027-10-31",
+    "end": "2027-11-05",
+    "topic": "To check",
     "link": null
   }
 ];
