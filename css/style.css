@@ -168,6 +168,17 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 .credentials-col li strong{color:var(--ink);font-weight:600;}
 @media(max-width:700px){.credentials-grid{grid-template-columns:1fr;gap:28px;}}
 
+.cred-card-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1000px;margin:0 auto;}
+.cred-card{background:var(--offwhite);border:1px solid var(--circle);border-radius:14px;padding:26px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:128px;}
+.cred-card img{width:40px;height:40px;object-fit:contain;}
+.cred-card p{font-family:'Fraunces',serif;font-weight:500;font-size:15px;color:var(--ink);line-height:1.35;margin:0;}
+.cred-divider{max-width:160px;height:1px;background:var(--circle);margin:40px auto 32px;}
+.cred-line-label{text-align:center;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--mocha);margin-bottom:10px;}
+.cred-line{text-align:center;font-size:13.5px;color:var(--ink-soft);max-width:760px;margin:0 auto 28px;line-height:1.7;}
+.cred-line:last-child{margin-bottom:0;}
+@media(max-width:760px){.cred-card-row{grid-template-columns:1fr 1fr;}}
+@media(max-width:480px){.cred-card-row{grid-template-columns:1fr;}}
+
 .press-logo-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 52px;}
 .press-logo{display:inline-flex;align-items:center;gap:7px;font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--ink-soft);letter-spacing:0.01em;text-decoration:none;opacity:0.82;transition:opacity 0.2s ease,color 0.2s ease;}
 .press-logo svg.press-logo-chevron{width:10px;height:7px;flex:0 0 auto;transform:rotate(-90deg);transition:transform 0.2s ease;}
@@ -754,6 +765,7 @@ body.nl-popup-lock{overflow:hidden;}
 .bio-photo-lg{flex:0 0 42%;max-width:560px;align-self:stretch;}
 .bio-photo-lg img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center 15%;display:block;}
 .bio-mid-v2{flex:1;padding:56px 60px;display:flex;flex-direction:column;justify-content:center;}
+.bio-mid-v2 p{font-family:'DM Sans',sans-serif;font-size:14px;color:var(--ink-soft);margin-bottom:15px;line-height:1.65;max-width:680px;}
 .bio-checklist{list-style:none;margin:22px 0 26px;padding:0;display:flex;flex-direction:column;gap:11px;}
 .bio-checklist li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--ink);line-height:1.5;}
 .bio-checklist li svg{flex:none;margin-top:2px;color:var(--mocha);}
