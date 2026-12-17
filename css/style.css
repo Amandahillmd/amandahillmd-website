@@ -414,25 +414,32 @@ form.signup-form button:hover{background:var(--dark-brown-hover);}
 /* SPEAKING SPLIT */
 .split{padding:88px 0;background:var(--cream);max-width:none;margin:0;}
 
-/* EVENTS PAGE — stat strip (between Topics and Talk Highlights) */
-.stat-strip{background:var(--cream);padding:0 0 72px;}
-.stat-strip-grid{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);background:var(--white);border-radius:18px;box-shadow:0 16px 44px rgba(26,21,18,0.08);overflow:hidden;}
-.stat-strip-item{padding:38px 28px;text-align:center;position:relative;}
-.stat-strip-item + .stat-strip-item::before{content:"";position:absolute;left:0;top:18%;bottom:18%;width:1px;background:var(--circle);}
-.stat-strip-num{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:clamp(34px,4vw,46px);color:var(--mocha-dark);line-height:1;margin-bottom:10px;}
-.stat-strip-label{font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:600;color:var(--ink-soft);line-height:1.4;max-width:22ch;margin:0 auto;}
+/* EVENTS PAGE — full-bleed statement banner (between Topics and Talk Highlights) */
+.stat-banner{position:relative;max-width:none;margin:0;padding:0;height:clamp(360px,42vw,520px);overflow:hidden;display:flex;align-items:center;}
+.stat-banner-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 64%;}
+.stat-banner-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,12,9,0.35) 0%,rgba(17,12,9,0.62) 100%);}
+.stat-banner-content{position:relative;z-index:1;width:100%;}
+.stat-banner-row{display:flex;align-items:center;justify-content:center;gap:clamp(28px,5vw,80px);flex-wrap:wrap;text-align:center;}
+.stat-banner-item{display:flex;flex-direction:column;align-items:center;}
+.stat-banner-num{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(46px,6.2vw,76px);color:var(--white);line-height:1;letter-spacing:-0.01em;}
+.stat-banner-num-text{font-size:clamp(28px,3.6vw,44px);}
+.stat-banner-label{margin-top:14px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;letter-spacing:0.03em;color:rgba(255,255,255,0.82);max-width:22ch;}
+.stat-banner-divider{width:1px;height:64px;background:rgba(255,255,255,0.28);}
 @media (max-width:760px){
-  .stat-strip-grid{grid-template-columns:1fr;border-radius:14px;}
-  .stat-strip-item + .stat-strip-item::before{left:18%;right:18%;top:0;bottom:auto;width:auto;height:1px;}
+  .stat-banner{height:auto;min-height:560px;padding:56px 0;}
+  .stat-banner-row{flex-direction:column;gap:32px;}
+  .stat-banner-divider{display:none;}
 }
+
+/* EVENTS PAGE — amplified Topics heading treatment */
+.split .col-left{position:relative;}
+.split .col-left h2{font-size:clamp(34px,4.4vw,54px);line-height:1.08;margin:14px 0 20px;}
+.split .col-left .eyebrow{display:flex;align-items:center;gap:12px;}
+.split .col-left .eyebrow::after{content:"";height:1px;width:46px;background:var(--mocha);opacity:0.5;}
 
 .split .wrap{display:grid;grid-template-columns:0.85fr 1.15fr;gap:64px;}
 .split h2{font-size:clamp(24px,2.8vw,32px);margin:12px 0 16px;}
 .split .col-left p{color:var(--ink-soft);font-size:15px;margin-bottom:24px;}
-.split-left-photo{position:relative;margin-top:40px;max-width:300px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(26,21,18,0.14);}
-.split-left-photo img{display:block;width:100%;height:100%;object-fit:cover;}
-.split-left-photo-caption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(26,21,18,0.55);backdrop-filter:blur(3px);color:var(--white);font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:0.03em;padding:9px 12px;border-radius:8px;}
-@media (max-width:760px){ .split-left-photo{margin:28px auto 0;} }
 .topic-list{list-style:none;}
 .topic-list li{position:relative;display:grid;grid-template-columns:56px 1fr;align-items:center;gap:18px;padding:20px 18px 20px 16px;border-top:1px solid var(--circle);font-size:14.5px;border-radius:10px;transition:background-color 0.3s ease,padding-left 0.3s ease;}
 .topic-list li:last-child{border-bottom:1px solid var(--circle);}
