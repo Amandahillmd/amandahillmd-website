@@ -170,8 +170,8 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 
 .press-logo-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:20px 52px;}
 .press-logo{display:inline-flex;align-items:center;gap:7px;font-family:'Fraunces',serif;font-weight:600;font-size:21px;color:var(--ink-soft);letter-spacing:0.01em;text-decoration:none;opacity:0.82;transition:opacity 0.2s ease,color 0.2s ease;}
-.press-logo svg{width:13px;height:13px;flex:0 0 auto;transition:transform 0.2s ease;}
-.press-logo:hover svg{transform:translateX(3px);}
+.press-logo svg.press-logo-chevron{width:10px;height:7px;flex:0 0 auto;transform:rotate(-90deg);transition:transform 0.2s ease;}
+.press-logo:hover svg.press-logo-chevron{transform:rotate(-90deg) translateY(-3px);}
 .press-logo:hover{opacity:1;color:var(--mocha);}
 @media(max-width:640px){.press-logo-row{gap:14px 30px;} .press-logo{font-size:17px;}}
 
