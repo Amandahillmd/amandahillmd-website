@@ -910,3 +910,10 @@ body.nl-popup-lock{overflow:hidden;}
 .page-header-contact::before{content:"";position:absolute;inset:0;background-image:url('/images/contact-bg-texture.webp');background-size:cover;background-position:center;opacity:0.22;}
 .page-header-contact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(240,235,231,0.55) 0%,rgba(240,235,231,0.85) 100%);}
 .page-header-contact .wrap{position:relative;z-index:1;}
+
+/* Event video highlight cards (Events page): event name + date caption, inline video modal */
+.evh-card-caption{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;}
+.evh-card-event{display:block;background-color:var(--mocha);color:var(--cream);font-family:'Fraunces',serif;font-weight:500;font-size:16.5px;line-height:1.4;padding:2px 7px;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+.evh-card-date{display:inline-block;margin-top:5px;background-color:var(--mocha);color:var(--cream);font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:0.03em;padding:2px 7px;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
+.evh-modal-video-wrap{background:#000;}
+.evh-modal-video{width:100%;height:100%;display:block;object-fit:contain;background:#000;}
