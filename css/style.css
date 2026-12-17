@@ -904,3 +904,9 @@ body.nl-popup-lock{overflow:hidden;}
   .stage-carousel-track{gap:8px;}
   .stage-nav{width:36px;height:36px;font-size:18px;}
 }
+
+/* Contact page header background texture */
+.page-header-contact{position:relative;background:var(--cream);}
+.page-header-contact::before{content:"";position:absolute;inset:0;background-image:url('/images/contact-bg-texture.webp');background-size:cover;background-position:center;opacity:0.22;}
+.page-header-contact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(240,235,231,0.55) 0%,rgba(240,235,231,0.85) 100%);}
+.page-header-contact .wrap{position:relative;z-index:1;}
