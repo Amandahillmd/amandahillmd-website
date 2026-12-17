@@ -485,6 +485,20 @@ footer{background:var(--cream);padding:56px 0 0;border-top:1px solid var(--circl
 .foot-col-newsletter .nl-terms{font-size:11.5px;color:var(--ink-soft);margin:12px 0 0;max-width:30ch;}
 .foot-col-newsletter .nl-terms a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px;}
 .foot-col-newsletter .nl-terms a:hover{color:var(--mocha);}
+
+/* Kit (ConvertKit) embedded form — restyle to a pill input + circular arrow button
+   to match the site's look. Targets Kit's standard "formkit-*" classes used by
+   both the footer signup and the popup signup embeds. */
+.formkit-form{width:100%;}
+.formkit-form .formkit-fields{display:flex;align-items:center;gap:6px;border:1px solid var(--circle);border-radius:999px;background:var(--white);padding:4px 4px 4px 20px;max-width:360px;}
+.formkit-form .formkit-field{flex:1;min-width:0;}
+.formkit-form .formkit-input{border:none !important;background:transparent !important;box-shadow:none !important;padding:12px 0 !important;font-family:'DM Sans',sans-serif !important;font-size:14px !important;color:var(--ink) !important;width:100%;}
+.formkit-form .formkit-input::placeholder{color:var(--ink-soft);opacity:1;}
+.formkit-form .formkit-submit{background:none !important;border:none !important;box-shadow:none !important;width:38px;height:38px;min-width:38px;border-radius:50% !important;display:flex;align-items:center;justify-content:center;color:var(--ink) !important;cursor:pointer;padding:0 !important;font-size:0;position:relative;transition:background 0.2s ease;}
+.formkit-form .formkit-submit:hover{background:var(--circle) !important;}
+.formkit-form .formkit-submit::after{content:"\2192";font-size:18px;font-family:'DM Sans',sans-serif;}
+.formkit-form .formkit-alert{font-size:12.5px;margin-top:10px;}
+.nl-popup #nl-popup-form-wrap .formkit-fields{max-width:none;}
 .foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
 .foot-logo .name{color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;}
 .foot-logo .sub{font-size:9.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-soft);}
