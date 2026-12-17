@@ -95,6 +95,14 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 .philosophy-phrases{margin:48px auto 0;max-width:62ch;padding-top:32px;border-top:1px solid var(--circle);}
 .philosophy-phrases p{font-family:'Fraunces',serif;font-style:italic;font-size:17px;color:var(--ink);line-height:1.6;margin-bottom:12px;}
 @media (max-width:860px){ .philosophy-grid{grid-template-columns:1fr 1fr;} }
+
+.focus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:6px;}
+.focus-item{text-align:center;background:var(--white);border:1px solid var(--circle);border-radius:14px;padding:30px 22px;}
+.focus-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--mocha);margin-bottom:16px;}
+.focus-item h4{font-family:'Fraunces',serif;font-weight:600;font-size:16px;margin-bottom:8px;}
+.focus-item p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;}
+@media (max-width:860px){ .focus-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:560px){ .focus-grid{grid-template-columns:1fr;} }
 @media (max-width:600px){ .philosophy-grid{grid-template-columns:1fr;} }
 
 /* PAGE HEADER (for non-home pages) */
