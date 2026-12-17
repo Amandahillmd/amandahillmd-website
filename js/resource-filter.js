@@ -1,6 +1,6 @@
 // Resources page: segmented tab filter (All / Newsletter / Podcasts / Blogs).
 // Webinars are grouped under the "Podcasts" tab since both are recorded
-// appearances. Deep links (e.g. /blog/#webinars from the nav dropdown)
+// appearances. Deep links (e.g. /resources/#webinars from the nav dropdown)
 // still work: the matching tab activates and the section scrolls into view.
 (function () {
   var bar = document.querySelector('.resource-filter-tabs');

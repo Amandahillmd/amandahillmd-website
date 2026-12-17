@@ -142,7 +142,7 @@
     "loc": "Virtual",
     "start": "2026-11-10",
     "end": "2026-11-10",
-    "link": "/blog/#ultralight-sunita",
+    "link": "/resources/#ultralight-sunita",
     "linkLabel": "Watch on Blog"
   },
   {
