@@ -91,8 +91,54 @@
     <div class="eyebrow" style="text-align:center;">Send a Message</div>
     <h2 style="text-align:center;margin:10px 0 32px;">We&rsquo;d Love to Hear From You</h2>
     <div id="contact-form-wrap">
-      <script async data-uid="1879881cea" src="https://amanda-hill-md-2.kit.com/1879881cea/index.js"></script>
+      <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="web3forms-contact">
+        <input type="hidden" name="access_key" value="b71b12f4-8c26-4940-b01c-ba393e13dbb0">
+        <input type="hidden" name="subject" value="New message from amandahillmd.com contact form">
+        <input type="hidden" name="from_name" value="Amanda Hill MD Website">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
+        <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+        <label>Email<input type="email" name="email" placeholder="you@email.com" required></label>
+        <label>Message<textarea name="message" rows="5" placeholder="How can we help?" required></textarea></label>
+        <button type="submit" class="btn btn-mocha">Send Message &rarr;</button>
+        <p id="web3forms-result" style="display:none;margin-top:4px;font-family:'DM Sans',sans-serif;font-size:14px;"></p>
+      </form>
     </div>
+    <script>
+    (function(){
+      var form = document.getElementById('web3forms-contact');
+      if(!form) return;
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var result = document.getElementById('web3forms-result');
+        var btn = form.querySelector('button[type="submit"]');
+        var formData = new FormData(form);
+        result.style.display = 'block';
+        result.style.color = 'var(--ink-soft)';
+        result.innerHTML = 'Sending...';
+        btn.disabled = true;
+        fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        }).then(function(response){ return response.json(); })
+          .then(function(json){
+            btn.disabled = false;
+            if (json.success) {
+              result.style.color = 'var(--mocha)';
+              result.innerHTML = "Thanks \u2014 we'll be in touch soon.";
+              form.reset();
+            } else {
+              result.style.color = '#b3362c';
+              result.innerHTML = json.message || 'Something went wrong. Please try again.';
+            }
+          }).catch(function(){
+            btn.disabled = false;
+            result.style.color = '#b3362c';
+            result.innerHTML = 'Something went wrong. Please try again.';
+          });
+      });
+    })();
+    </script>
   </div>
 </section>
 
