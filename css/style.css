@@ -338,7 +338,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 .hero-caption .hero-caption-name{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:15px;letter-spacing:0.02em;margin-bottom:4px;}
 .hero-caption .hero-caption-line{display:block;font-size:10.5px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:rgba(255,255,255,0.78);line-height:1.5;}
 @media (max-width:640px){ .hero-caption{right:16px;bottom:16px;padding:10px 14px;} .hero-caption .hero-caption-name{font-size:13px;} .hero-caption .hero-caption-line{font-size:9.5px;} }
-.hero-about{background-image:url('../images/bio-hero-photo.webp');background-position:center 32%;}
+.hero-about{background-image:url('../images/bio-hero-photo.webp');background-position:center 0%;aspect-ratio:1.2/1;max-height:1300px;}
 .hero-mobile-media{display:none;}
 .hero-caption-mobile{display:none;}
 @media (max-width:760px){
