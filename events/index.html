@@ -92,30 +92,67 @@
     <div class="eyebrow" style="text-align:center;">Event Highlights</div>
     <h2 style="text-align:center;margin-bottom:10px;">Recent Talks</h2>
     <p style="text-align:center;color:var(--ink-soft);font-size:14.5px;max-width:48ch;margin:0 auto 36px;">Video highlights from recent conferences and summits.</p>
-    <div class="event-highlight-grid">
-      <a href="#" class="event-highlight-card" data-video="/videos/amanda-hill-summit-highlight.mp4" data-poster="/images/herlongevity-summit-poster.webp" aria-label="Watch: Skin as a Longevity Organ, HerLongevity Summit">
-        <img src="/images/herlongevity-summit-poster.webp" alt="Dr. Hill at the HerLongevity Summit, Skin as a Longevity Organ">
-        <span class="event-highlight-pill">Summit</span>
-        <span class="event-highlight-play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      </a>
-      <a href="#" class="event-highlight-card" data-video="/videos/amanda-hill-docs-summit.mp4" data-poster="/images/docs-summit-poster.webp" aria-label="Watch: Beyond the Surface, DOCS Summit">
-        <img src="/images/docs-summit-poster.webp" alt="Dr. Hill at the DOCS Summit, Beyond the Surface">
-        <span class="event-highlight-pill">Summit</span>
-        <span class="event-highlight-play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      </a>
-      <a href="#" class="event-highlight-card" data-video="/videos/amanda-hill-collaborative-care-summit.mp4" data-poster="/images/collaborative-care-summit-poster.webp" aria-label="Watch: Prevention Is the Goal, Collaborative Care Summit">
-        <img src="/images/collaborative-care-summit-poster.webp" alt="Dr. Hill at the Collaborative Care Summit, Prevention Is the Goal">
-        <span class="event-highlight-pill">Panel</span>
-        <span class="event-highlight-play"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-      </a>
+    <div class="resource-grid">
+      <div class="resource-card" tabindex="0" role="button" aria-haspopup="dialog"
+        data-badge="Summit"
+        data-type="Summit"
+        data-date="Oct 3, 2026 &middot; New York City"
+        data-title="Skin as a Longevity Organ"
+        data-desc="A talk on reframing skin as a longevity organ in its own right, not just a cosmetic afterthought. Recorded live at the HerLongevity Summit."
+        data-link="/videos/amanda-hill-summit-highlight.mp4"
+        data-cta="Watch the Highlight"
+        data-cover="/images/event-highlight-herlongevity.webp">
+        <img class="resource-card-photo" style="object-position:center 25%;" src="/images/event-highlight-herlongevity.webp" alt="Dr. Hill on stage at the HerLongevity Summit">
+        <div class="resource-card-scrim-top"></div>
+        <span class="resource-card-badge">Summit</span>
+        <div class="resource-card-scrim-bottom"></div>
+        <div class="resource-card-highlight"><span>Skin as a Longevity Organ</span></div>
+      </div>
+      <div class="resource-card" tabindex="0" role="button" aria-haspopup="dialog"
+        data-badge="Summit"
+        data-type="Summit"
+        data-date="Sep 25&ndash;27, 2026 &middot; Nashville, TN"
+        data-title="Beyond the Surface"
+        data-desc="A talk on moving beyond topical skincare to the systemic drivers of skin aging. Recorded at the DOCS Provider Summit."
+        data-link="/videos/amanda-hill-docs-summit.mp4"
+        data-cta="Watch the Highlight"
+        data-cover="/images/event-highlight-docs-summit.webp">
+        <img class="resource-card-photo" style="object-position:center 20%;" src="/images/event-highlight-docs-summit.webp" alt="Dr. Hill presenting at the DOCS Provider Summit">
+        <div class="resource-card-scrim-top"></div>
+        <span class="resource-card-badge">Summit</span>
+        <div class="resource-card-scrim-bottom"></div>
+        <div class="resource-card-highlight"><span>Beyond the Surface</span></div>
+      </div>
+      <div class="resource-card" tabindex="0" role="button" aria-haspopup="dialog"
+        data-badge="Panel"
+        data-type="Panel"
+        data-date="Orlando, FL"
+        data-title="Prevention Is the Goal"
+        data-desc="A panel discussion on why prevention, not correction, is the goal in collaborative, whole-body care. Recorded at the Collaborative Care Summit."
+        data-link="/videos/amanda-hill-collaborative-care-summit.mp4"
+        data-cta="Watch the Highlight"
+        data-cover="/images/event-highlight-collaborative-care.webp">
+        <img class="resource-card-photo" style="object-position:center 15%;" src="/images/event-highlight-collaborative-care.webp" alt="Dr. Hill on a panel at the Collaborative Care Summit">
+        <div class="resource-card-scrim-top"></div>
+        <span class="resource-card-badge">Panel</span>
+        <div class="resource-card-scrim-bottom"></div>
+        <div class="resource-card-highlight"><span>Prevention Is the Goal</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<div class="ehl-modal-overlay" id="ehl-modal-overlay">
-  <div class="ehl-modal">
-    <button type="button" class="ehl-modal-close" aria-label="Close">&times;</button>
-    <video controls><source src="" type="video/mp4"></video>
+<div class="resource-modal-overlay" id="resource-modal-overlay">
+  <div class="resource-modal" role="dialog" aria-modal="true" aria-labelledby="resource-modal-title">
+    <button type="button" class="resource-modal-close" aria-label="Close">&times;</button>
+    <div class="resource-modal-cover"><img src="" alt=""></div>
+    <div class="resource-modal-body">
+      <span class="resource-modal-badge"></span>
+      <span class="podcast-date resource-modal-date"></span>
+      <h3 class="resource-modal-title" id="resource-modal-title"></h3>
+      <p class="resource-modal-desc"></p>
+      <a href="#" target="_blank" rel="noopener" class="btn btn-mocha resource-modal-link">View &rarr;</a>
+    </div>
   </div>
 </div>
 
@@ -1582,7 +1619,7 @@
 
 <script src="/js/nav.js"></script>
 <script src="/js/reveal.js"></script>
-<script src="/js/event-highlights.js"></script>
+<script src="/js/resource-modal.js"></script>
 
 </body>
 </html>
