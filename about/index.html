@@ -67,7 +67,12 @@
     </a>
     <ul class="nav-links">
       <li><a href="/">Home</a></li>
-      <li><a href="/about/" class="active">About</a></li>
+      <li class="nav-dropdown-wrap"><a href="/about/" class="active">About Us<svg class="nav-caret" width="9" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <ul class="nav-dropdown">
+          <li><a href="/about/">About Dr. Amanda</a></li>
+          <li><a href="/about/#contact-cta">Contact</a></li>
+        </ul>
+      </li>
       <li><a href="/speaking/">Speaking</a></li>
       <li><a href="/events/">Events</a></li>
       <li class="nav-dropdown-wrap"><a href="/blog/">Resources</a>
@@ -89,22 +94,26 @@
   </div>
 </nav>
 
-<div class="page-header">
-  <div class="wrap">
-    <div class="eyebrow">About</div>
-    <h1>About Dr. Amanda Hill</h1>
-  </div>
-</div>
-
-<section class="credibility">
-  <div class="wrap credibility-wrap">
-    <div class="credibility-featured">As Featured In <a href="https://www.cnn.com/cnn-underscored/beauty/exosomes-skin-care" target="_blank" rel="noopener"><strong>CNN Underscored</strong></a> &middot; <a href="https://innocosevents.com/blog/longevity100-in-beauty-and-wellness-list-2026" target="_blank" rel="noopener"><strong>INNOCOS Longevity100</strong></a></div>
-    <div class="credibility-divider"></div>
-    <div class="credibility-badges">
-      <span>Stanford-Trained</span><span class="sep">&middot;</span>
-      <span>Board-Certified Dermatologist</span><span class="sep">&middot;</span>
-      <span>Longevity Medicine Physician</span>
+<section style="background:var(--cream);">
+  <div class="wrap page-header-split-grid">
+    <div>
+      <div class="eyebrow">About Dr. Hill</div>
+      <h1>Dr. Amanda Hill, MD</h1>
+      <p style="font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--mocha);margin-top:10px;">Board-Certified Dermatologist &middot; Longevity Medicine Physician</p>
+      <p>I'm a board-certified dermatologist and longevity medicine physician, Stanford trained, and founder of RENEW: Longevity and Regenerative Aesthetics.</p>
+      <a href="/book/" class="btn btn-mocha" style="margin-top:8px;">Book a Discovery Call &rarr;</a>
     </div>
+    <div class="page-header-photo">
+      <img src="/images/bio-photo.webp" alt="Amanda Hill, MD">
+    </div>
+  </div>
+</section>
+
+<section style="padding:56px 0 8px;text-align:center;">
+  <div class="wrap">
+    <div class="eyebrow" style="text-align:center;">Dermatology &amp; Longevity</div>
+    <h2 style="margin-top:12px;max-width:26ch;margin-left:auto;margin-right:auto;">&ldquo;Skin ages from the inside out. I treat it that way.&rdquo;</h2>
+    <p style="margin:18px auto 0;max-width:62ch;color:var(--ink-soft);font-size:16px;line-height:1.6;">My approach connects dermatology, regenerative aesthetics, and longevity medicine to support healthier skin and healthier aging. I look beyond what's visible, consider the biology behind it, and prioritize evidence over hype.</p>
   </div>
 </section>
 
@@ -115,15 +124,9 @@
       <div class="bio-photo-caption">Amanda Hill, MD, FAAD, ABAARM, MSCP<br>Founder, RENEW</div>
     </div>
     <div class="bio-mid-v2">
-      <h2 class="bio-heading">About Dr. Amanda Hill</h2>
+      <div class="eyebrow">Dr. Hill&rsquo;s Story</div>
+      <h2 class="bio-heading">How She Treats Skin From the Inside Out</h2>
       <p>I'm a board-certified dermatologist and longevity medicine physician, Stanford trained and a Fellow of the American Academy of Anti-Aging Medicine. Before founding RENEW: Longevity and Regenerative Aesthetics in Shelby Twp, MI, I spent nearly a decade as a Flight Surgeon and dermatologist in the U.S. Air Force.</p>
-      <ul class="bio-checklist">
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Board-Certified Dermatologist, Stanford-Trained</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Fellow, American Academy of Anti-Aging Medicine</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Menopause Society Certified Practitioner (MSCP)</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Founder, RENEW: Longevity and Regenerative Aesthetics</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Featured in CNN Underscored as a skincare expert</li>
-      </ul>
       <p style="font-weight:600;color:var(--ink);">If that resonates, you're in the right place.</p>
       <details class="bio-expand">
         <summary class="text-link-chevron" style="padding-left:0;">Read the Full Story<svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
@@ -158,6 +161,9 @@
 
 <section class="credentials">
   <div class="wrap">
+    <div class="eyebrow" style="text-align:center;">Credentials &amp; Certifications</div>
+    <h2 style="text-align:center;margin:10px auto 10px;max-width:28ch;">Dermatology, Longevity &amp; Hormonal Health</h2>
+    <p style="text-align:center;color:var(--ink-soft);font-size:14.5px;max-width:58ch;margin:0 auto 36px;">As a board-certified dermatologist and a Fellow of the American Academy of Anti-Aging Medicine, Dr. Hill practices at the intersection of dermatology, longevity, and hormonal health.</p>
     <div class="credential-badges-row">
       <div class="credential-badge">
         <span class="credential-badge-circle"><img src="/images/badge-aad.webp" alt="American Academy of Dermatology"></span>
@@ -192,6 +198,47 @@
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="philosophy" id="philosophy">
+  <div class="wrap">
+    <div class="eyebrow">Mission &amp; Values</div>
+    <h2>Science First, Whole-Person, Longevity-Minded</h2>
+    <p class="philosophy-lead">My approach connects dermatology, regenerative aesthetics, and longevity medicine to support healthier skin and healthier aging. I look beyond what's visible, consider the biology behind it, and prioritize evidence over hype.</p>
+    <div class="philosophy-grid">
+      <div class="philosophy-item">
+        <h4>01&nbsp; Skin ages from the inside out</h4>
+        <p>Skin health doesn't exist in isolation. Hormones, metabolic health, nutrition, sleep, inflammation, and muscle all influence how skin changes over time.</p>
+      </div>
+      <div class="philosophy-item">
+        <h4>02&nbsp; Look beyond the visible signs of aging</h4>
+        <p>Rather than focusing only on wrinkles, volume loss, or pigmentation, I want to understand the underlying biology and contributing factors.</p>
+      </div>
+      <div class="philosophy-item">
+        <h4>03&nbsp; Optimize the patient, then regenerate the tissue</h4>
+        <p>Before any treatment or product, I consider overall health and the biological factors that influence tissue repair and regeneration.</p>
+      </div>
+      <div class="philosophy-item">
+        <h4>04&nbsp; Science first. Marketing second</h4>
+        <p>Recommendations are grounded in evidence, with a clear line between what's established, what's promising, and what still needs research. I don't chase every trend or make unsupported promises.</p>
+      </div>
+      <div class="philosophy-item">
+        <h4>05&nbsp; The goal isn't to stop aging</h4>
+        <p>The goal is healthy skin function, resilience, and overall health for as long as possible, not a wrinkle-free face or trying to look 25 forever.</p>
+      </div>
+      <div class="philosophy-item">
+        <h4>06&nbsp; Treat the whole person, not just the face</h4>
+        <p>A good consultation provides clarity, considers the individual patient, and sometimes means explaining why a requested procedure isn't the best choice.</p>
+      </div>
+    </div>
+    <div class="philosophy-phrases">
+      <p>&ldquo;Anti-aging is a marketing word. Skin longevity is a medical goal.&rdquo;</p>
+      <p>&ldquo;A good consult should sometimes talk you out of the procedure you came in for.&rdquo;</p>
+      <p>&ldquo;You should leave an appointment with more clarity than pressure.&rdquo;</p>
+    </div>
+    <p style="font-weight:600;color:var(--ink);margin-top:36px;">If that resonates, you're in the right place.</p>
+    <a href="/book/" class="text-link-chevron" style="padding-left:0;">Ready to talk? Book a Discovery Call<svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </section>
 
@@ -256,44 +303,18 @@
   </div>
 </section>
 
-<section class="philosophy" id="philosophy">
+
+
+<section style="padding:72px 0;background:var(--cream);max-width:none;margin:0;text-align:center;">
   <div class="wrap">
-    <div class="eyebrow">My Philosophy</div>
-    <h2>&ldquo;Skin ages from the inside out. I treat it that way.&rdquo;</h2>
-    <p class="philosophy-lead">My approach connects dermatology, regenerative aesthetics, and longevity medicine to support healthier skin and healthier aging. I look beyond what's visible, consider the biology behind it, and prioritize evidence over hype.</p>
-    <div class="philosophy-grid">
-      <div class="philosophy-item">
-        <h4>01&nbsp; Skin ages from the inside out</h4>
-        <p>Skin health doesn't exist in isolation. Hormones, metabolic health, nutrition, sleep, inflammation, and muscle all influence how skin changes over time.</p>
-      </div>
-      <div class="philosophy-item">
-        <h4>02&nbsp; Look beyond the visible signs of aging</h4>
-        <p>Rather than focusing only on wrinkles, volume loss, or pigmentation, I want to understand the underlying biology and contributing factors.</p>
-      </div>
-      <div class="philosophy-item">
-        <h4>03&nbsp; Optimize the patient, then regenerate the tissue</h4>
-        <p>Before any treatment or product, I consider overall health and the biological factors that influence tissue repair and regeneration.</p>
-      </div>
-      <div class="philosophy-item">
-        <h4>04&nbsp; Science first. Marketing second</h4>
-        <p>Recommendations are grounded in evidence, with a clear line between what's established, what's promising, and what still needs research. I don't chase every trend or make unsupported promises.</p>
-      </div>
-      <div class="philosophy-item">
-        <h4>05&nbsp; The goal isn't to stop aging</h4>
-        <p>The goal is healthy skin function, resilience, and overall health for as long as possible, not a wrinkle-free face or trying to look 25 forever.</p>
-      </div>
-      <div class="philosophy-item">
-        <h4>06&nbsp; Treat the whole person, not just the face</h4>
-        <p>A good consultation provides clarity, considers the individual patient, and sometimes means explaining why a requested procedure isn't the best choice.</p>
-      </div>
+    <div class="eyebrow" style="text-align:center;">Press &amp; Features</div>
+    <h2 style="margin:10px auto 10px;max-width:28ch;">Recognized for Skin Longevity Expertise</h2>
+    <p style="color:var(--ink-soft);font-size:14.5px;max-width:58ch;margin:0 auto 36px;">Dr. Hill has been quoted as a featured expert on exosome skincare and named to the 2026 Longevity100 in Beauty &amp; Wellness list.</p>
+    <div class="press-logo-row">
+      <a href="https://www.cnn.com/cnn-underscored/beauty/exosomes-skin-care" target="_blank" rel="noopener" class="press-logo">CNN Underscored</a>
+      <a href="https://innocosevents.com/blog/longevity100-in-beauty-and-wellness-list-2026" target="_blank" rel="noopener" class="press-logo">INNOCOS</a>
     </div>
-    <div class="philosophy-phrases">
-      <p>&ldquo;Anti-aging is a marketing word. Skin longevity is a medical goal.&rdquo;</p>
-      <p>&ldquo;A good consult should sometimes talk you out of the procedure you came in for.&rdquo;</p>
-      <p>&ldquo;You should leave an appointment with more clarity than pressure.&rdquo;</p>
-    </div>
-    <p style="font-weight:600;color:var(--ink);margin-top:36px;">If that resonates, you're in the right place.</p>
-    <a href="/book/" class="text-link-chevron" style="padding-left:0;">Ready to talk? Book a Discovery Call<svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a href="/blog/#features" class="text-link-chevron" style="margin-top:20px;">See All Press &amp; Features<svg viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(-90deg);transform-origin:50% 50%;"/></svg></a>
   </div>
 </section>
 
@@ -318,7 +339,7 @@
         <img src="/images/speaking-photo.webp" alt="Dr. Amanda Hill speaking on a fireside chat panel">
         <span class="dual-cta-body">
           <span class="dual-cta-meta">Speaking &middot; Consulting &middot; Partnerships</span>
-          <h3>Partner With Dr. Hill</h3>
+          <h3>Work With Me</h3>
           <p>Keynotes, advisory work, and KOL collaborations with science-first brands.</p>
           <span class="dual-cta-link">Email Dr. Hill &rarr;</span>
         </span>
