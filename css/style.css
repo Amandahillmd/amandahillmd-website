@@ -313,7 +313,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 /* HERO - full-bleed cover */
 .hero{
   position:relative;
-  min-height:640px;
+  width:100%;
+  aspect-ratio:2.1/1;
+  min-height:420px;
+  max-height:760px;
   display:flex;align-items:center;
   max-width:none;
   margin:0;
@@ -339,7 +342,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 .hero-mobile-media{display:none;}
 .hero-caption-mobile{display:none;}
 @media (max-width:760px){
-  .hero{background-image:none;display:block;min-height:0;}
+  .hero{background-image:none;display:block;min-height:0;aspect-ratio:auto;max-height:none;}
   .hero-about{background-image:none;}
   .hero-mobile-media{display:block;position:relative;}
   .hero-mobile-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;}
