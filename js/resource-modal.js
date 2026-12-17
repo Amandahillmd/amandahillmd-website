@@ -16,13 +16,7 @@
     var cover = card.getAttribute('data-cover') || '';
     var title = card.getAttribute('data-title') || '';
     if (coverImg) { coverImg.src = cover; coverImg.alt = title; }
-    if (badgeEl) {
-      var badgeName = card.getAttribute('data-badge') || '';
-      var badgeType = card.getAttribute('data-type') || '';
-      badgeEl.textContent = (badgeType && badgeType.toLowerCase() !== badgeName.toLowerCase())
-        ? (badgeType + ' \u00b7 ' + badgeName)
-        : badgeName;
-    }
+    if (badgeEl) badgeEl.textContent = card.getAttribute('data-type') || card.getAttribute('data-badge') || '';
     if (dateEl) dateEl.textContent = card.getAttribute('data-date') || '';
     if (titleEl) titleEl.textContent = title;
     if (descEl) descEl.textContent = card.getAttribute('data-desc') || '';
