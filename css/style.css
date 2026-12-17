@@ -478,7 +478,7 @@ form.signup-form button:hover{background:var(--dark-brown-hover);}
 
 /* FOOTER */
 footer{background:var(--cream);padding:56px 0 0;border-top:1px solid var(--circle);}
-.foot-grid{display:grid;grid-template-columns:1.3fr 0.8fr 0.8fr 0.9fr 1.3fr;gap:32px;padding-bottom:44px;}
+.foot-grid{display:grid;grid-template-columns:1.3fr 0.85fr 0.85fr 0.7fr 1.3fr;gap:32px;padding-bottom:44px;}
 .foot-col-brand p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:4px 0 16px;}
 .foot-col-newsletter p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:0 0 16px;}
 .foot-col-newsletter #footer-nl-form-wrap{width:100%;max-width:320px;}
