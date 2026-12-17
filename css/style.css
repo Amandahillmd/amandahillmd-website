@@ -477,8 +477,14 @@ form.signup-form button:hover{background:var(--dark-brown-hover);}
 .partners-note a:hover{color:var(--white);border-color:var(--white);}
 
 /* FOOTER */
-footer{background:var(--offwhite);padding:56px 0 0;}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;}
+footer{background:var(--cream);padding:56px 0 0;border-top:1px solid var(--circle);}
+.foot-grid{display:grid;grid-template-columns:1.3fr 0.8fr 0.8fr 0.9fr 1.3fr;gap:32px;padding-bottom:44px;}
+.foot-col-brand p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:4px 0 16px;}
+.foot-col-newsletter p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:0 0 16px;}
+.foot-col-newsletter #footer-nl-form-wrap{width:100%;max-width:320px;}
+.foot-col-newsletter .nl-terms{font-size:11.5px;color:var(--ink-soft);margin:12px 0 0;max-width:30ch;}
+.foot-col-newsletter .nl-terms a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px;}
+.foot-col-newsletter .nl-terms a:hover{color:var(--mocha);}
 .foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
 .foot-logo .name{color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;}
 .foot-logo .sub{font-size:9.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-soft);}
@@ -502,6 +508,7 @@ footer{background:var(--offwhite);padding:56px 0 0;}
 .foot-legal-links a{margin-left:0;}
 .foot-legal-links .sep{opacity:0.5;}
 .foot-badge img{width:40px;height:40px;border-radius:50%;display:block;}
+@media (max-width:1150px){ .foot-grid{grid-template-columns:1fr 1fr 1fr;row-gap:36px;} }
 @media (max-width:900px){ .foot-grid{grid-template-columns:1fr 1fr;row-gap:36px;} }
 @media (max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
 
