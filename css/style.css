@@ -488,24 +488,12 @@ form.signup-form button:hover{background:var(--dark-brown-hover);}
 footer{background:var(--cream);padding:56px 0 0;border-top:1px solid var(--circle);}
 .foot-grid{display:grid;grid-template-columns:1.3fr 0.85fr 0.85fr 0.7fr 1.3fr;gap:32px;padding-bottom:44px;}
 .foot-col-brand p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:4px 0 16px;}
-.foot-col-newsletter p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:0 0 16px;}
+.foot-col-newsletter p{font-size:13px;color:var(--ink-soft);max-width:30ch;margin:0 0 10px;}
 .foot-col-newsletter #footer-nl-form-wrap{width:100%;max-width:320px;}
 .foot-col-newsletter .nl-terms{font-size:11.5px;color:var(--ink-soft);margin:12px 0 0;max-width:30ch;}
 .foot-col-newsletter .nl-terms a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:2px;}
 .foot-col-newsletter .nl-terms a:hover{color:var(--mocha);}
 
-/* Kit (ConvertKit) embedded form — restyle to a pill input + circular arrow button
-   to match the site's look. Targets Kit's standard "formkit-*" classes used by
-   both the footer signup and the popup signup embeds. */
-.formkit-form{width:100%;}
-.formkit-form .formkit-fields{display:flex;align-items:center;gap:6px;border:1px solid var(--circle);border-radius:999px;background:var(--white);padding:4px 4px 4px 20px;max-width:360px;}
-.formkit-form .formkit-field{flex:1;min-width:0;}
-.formkit-form .formkit-input{border:none !important;background:transparent !important;box-shadow:none !important;padding:12px 0 !important;font-family:'DM Sans',sans-serif !important;font-size:14px !important;color:var(--ink) !important;width:100%;}
-.formkit-form .formkit-input::placeholder{color:var(--ink-soft);opacity:1;}
-.formkit-form .formkit-submit{background:none !important;border:none !important;box-shadow:none !important;width:38px;height:38px;min-width:38px;border-radius:50% !important;display:flex;align-items:center;justify-content:center;color:var(--ink) !important;cursor:pointer;padding:0 !important;font-size:0;position:relative;transition:background 0.2s ease;}
-.formkit-form .formkit-submit:hover{background:var(--circle) !important;}
-.formkit-form .formkit-submit::after{content:"\2192";font-size:18px;font-family:'DM Sans',sans-serif;}
-.formkit-form .formkit-alert{font-size:12.5px;margin-top:10px;}
 .nl-popup #nl-popup-form-wrap .formkit-fields{max-width:none;}
 .foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
 .foot-logo .name{color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;}
@@ -602,53 +590,63 @@ body.nl-popup-lock{overflow:hidden;}
 .nl-popup-close:hover{color:var(--ink);}
 .nl-popup-icon{width:48px;height:48px;border-radius:50%;background:var(--mocha);color:var(--white);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;}
 .nl-popup h3{font-size:21px;margin:10px 0 10px;}
-.nl-popup p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0 0 20px;}
+.nl-popup p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:0 0 14px;}
 @media(max-width:480px){.nl-popup{padding:32px 24px;}}
-/* Harmonize the embedded Kit/ConvertKit newsletter form with site brand styling: one pill-shaped bar, input on the left, arrow button on the right */
+/* Harmonize the embedded Kit/ConvertKit newsletter form with site brand styling: clean
+   stacked inputs (no pill/oval wrapper), full-text Subscribe button */
+.formkit-form{width:100%;margin:0 !important;}
 .formkit-form .formkit-fields{
   display:flex !important;
-  align-items:center !important;
-  background:var(--white) !important;
-  border:1px solid var(--circle) !important;
-  border-radius:999px !important;
-  padding:6px 6px 6px 22px !important;
+  flex-direction:column !important;
+  background:none !important;
+  border:none !important;
+  border-radius:0 !important;
+  padding:0 !important;
   gap:10px !important;
-  transition:border-color 0.2s ease !important;
+  max-width:320px;
 }
-.formkit-form .formkit-fields:focus-within{border-color:var(--mocha) !important;}
-.formkit-form .formkit-field{flex:1 1 auto !important;}
+.formkit-form .formkit-field{width:100% !important;flex:none !important;}
 .formkit-form .formkit-input{
   font-family:'DM Sans',sans-serif !important;
-  font-size:14.5px !important;
-  padding:10px 0 !important;
-  border:none !important;
-  background:transparent !important;
+  font-size:14px !important;
+  padding:12px 16px !important;
+  border:1px solid var(--circle) !important;
+  border-radius:10px !important;
+  background:var(--white) !important;
   color:var(--ink) !important;
   margin:0 !important;
   width:100% !important;
+  box-shadow:none !important;
+  transition:border-color 0.2s ease !important;
 }
-.formkit-form .formkit-input:focus{outline:none !important;}
+.formkit-form .formkit-input:focus{outline:none !important;border-color:var(--mocha) !important;}
 .formkit-form .formkit-input::placeholder{color:var(--ink-soft) !important;}
 .formkit-form .formkit-submit{
+  width:100% !important;
+  max-width:none !important;
+  height:auto !important;
+  min-width:0 !important;
   flex:none !important;
-  width:40px !important;
-  height:40px !important;
-  padding:0 !important;
-  margin:0 !important;
-  border-radius:50% !important;
+  border-radius:999px !important;
   background:var(--mocha) !important;
   color:var(--white) !important;
   border:none !important;
-  font-size:0 !important;
-  line-height:1 !important;
+  font-family:'DM Sans',sans-serif !important;
+  font-size:13px !important;
+  font-weight:700 !important;
+  letter-spacing:0.04em !important;
+  text-transform:uppercase !important;
+  padding:13px 20px !important;
+  margin:2px 0 0 !important;
+  line-height:1.2 !important;
   display:flex !important;
   align-items:center !important;
   justify-content:center !important;
+  cursor:pointer;
   transition:background 0.2s ease !important;
 }
-.formkit-form .formkit-submit::after{content:"\2192";font-size:17px !important;}
+.formkit-form .formkit-submit::after{content:none !important;}
 .formkit-form .formkit-submit:hover{background:var(--mocha-dark,var(--dark-brown)) !important;}
-@media (max-width:480px){.formkit-form .formkit-fields{padding-left:18px;}}
 
 /* Resources page: podcast/webinar cover cards (torn-paper poster look in the site's warm-neutral
    brand palette) and the click-through detail modal */
