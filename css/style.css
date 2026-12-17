@@ -98,7 +98,17 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 
 .focus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:6px;}
 .focus-item{text-align:center;background:var(--white);border:1px solid var(--circle);border-radius:14px;padding:30px 22px;}
-.focus-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--mocha);margin-bottom:16px;}
+.focus-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--cream);color:var(--mocha);margin-bottom:16px;position:relative;overflow:hidden;}
+.focus-icon svg{position:relative;z-index:1;}
+.focus-icon::before{content:"";position:absolute;inset:0;opacity:0.85;}
+.focus-icon-skin::before{background:radial-gradient(circle at 28% 30%, #E8B4A8 0%, #E8B4A8 18%, transparent 19%), radial-gradient(circle at 70% 65%, #D98E7E 0%, #D98E7E 14%, transparent 15%), radial-gradient(circle at 60% 20%, #F0CFC4 0%, #F0CFC4 12%, transparent 13%), linear-gradient(135deg,#FBE6DF,#F3CFC3);}
+.focus-icon-skin{color:#8A4A3A;}
+.focus-icon-longevity::before{background:radial-gradient(circle at 30% 70%, #9BBF9A 0%, #9BBF9A 18%, transparent 19%), radial-gradient(circle at 68% 30%, #6F9E78 0%, #6F9E78 14%, transparent 15%), radial-gradient(circle at 65% 70%, #C3DCC0 0%, #C3DCC0 12%, transparent 13%), linear-gradient(135deg,#E3EFDF,#CFE4CB);}
+.focus-icon-longevity{color:#3F6B45;}
+.focus-icon-women::before{background:radial-gradient(circle at 32% 28%, #C9ACD6 0%, #C9ACD6 18%, transparent 19%), radial-gradient(circle at 68% 65%, #A880B8 0%, #A880B8 14%, transparent 15%), radial-gradient(circle at 60% 75%, #E0CBE8 0%, #E0CBE8 12%, transparent 13%), linear-gradient(135deg,#F1E3F3,#DFC9E6);}
+.focus-icon-women{color:#6B3E79;}
+.focus-icon-ai::before{background:radial-gradient(circle at 30% 65%, #8FB7D6 0%, #8FB7D6 18%, transparent 19%), radial-gradient(circle at 68% 30%, #D9B465 0%, #D9B465 14%, transparent 15%), radial-gradient(circle at 65% 70%, #BFD9EC 0%, #BFD9EC 12%, transparent 13%), linear-gradient(135deg,#E4EEF6,#CFE1EE);}
+.focus-icon-ai{color:#2E5A7A;}
 .focus-item h4{font-family:'Fraunces',serif;font-weight:600;font-size:16px;margin-bottom:8px;}
 .focus-item p{font-size:13.5px;color:var(--ink-soft);line-height:1.55;}
 @media (max-width:860px){ .focus-grid{grid-template-columns:1fr 1fr;} }
@@ -169,7 +179,7 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 @media(max-width:700px){.credentials-grid{grid-template-columns:1fr;gap:28px;}}
 
 .cred-card-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1000px;margin:0 auto;}
-.cred-card{background:var(--offwhite);border:1px solid var(--circle);border-radius:14px;padding:26px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:128px;}
+.cred-card{background:var(--white);border:1px solid var(--circle);border-radius:14px;padding:26px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:128px;box-shadow:0 4px 16px rgba(26,21,18,0.05);}
 .cred-card img{width:40px;height:40px;object-fit:contain;}
 .cred-card p{font-family:'Fraunces',serif;font-weight:500;font-size:15px;color:var(--ink);line-height:1.35;margin:0;}
 .cred-divider{max-width:160px;height:1px;background:var(--circle);margin:40px auto 32px;}
