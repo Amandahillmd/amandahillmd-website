@@ -911,6 +911,11 @@ body.nl-popup-lock{overflow:hidden;}
 .page-header-contact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(240,235,231,0.55) 0%,rgba(240,235,231,0.85) 100%);}
 .page-header-contact .wrap{position:relative;z-index:1;}
 
+.page-header-events{position:relative;background:var(--cream);}
+.page-header-events::before{content:"";position:absolute;inset:0;background-image:url('/images/events-bg-texture.webp');background-size:cover;background-position:center;opacity:0.22;}
+.page-header-events::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(240,235,231,0.55) 0%,rgba(240,235,231,0.85) 100%);}
+.page-header-events .wrap{position:relative;z-index:1;}
+
 /* Event video highlight cards (Events page): event name + date caption, inline video modal */
 .evh-card-caption{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;}
 .evh-card-event{display:block;background-color:var(--mocha);color:var(--cream);font-family:'Fraunces',serif;font-weight:500;font-size:16.5px;line-height:1.4;padding:2px 7px;box-decoration-break:clone;-webkit-box-decoration-break:clone;}
