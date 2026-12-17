@@ -11,7 +11,6 @@
   var indicator = bar.querySelector('.rf-tab-indicator');
 
   var hashToFilter = {
-    '#newsletter': 'newsletter',
     '#podcasts': 'podcasts',
     '#webinars': 'podcasts',
     '#articles': 'blogs'
