@@ -233,6 +233,13 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 .booking-photo{border-radius:14px;overflow:hidden;box-shadow:0 10px 32px rgba(26,21,18,0.12);align-self:stretch;max-height:460px;}
 .booking-photo img{display:block;width:100%;height:100%;object-fit:cover;}
 @media (max-width:760px){ .booking-photo{order:-1;max-height:340px;max-width:340px;margin:0 auto;} }
+.booking-cta-split{max-width:1040px;margin:64px auto 0;display:grid;grid-template-columns:0.85fr 1.05fr;align-items:center;gap:52px;}
+.booking-cta-split .booking-single{margin:0;text-align:left;max-width:460px;}
+@media (max-width:760px){
+  .booking-cta-split{grid-template-columns:1fr;gap:28px;}
+  .booking-cta-split .booking-photo{max-height:340px;max-width:340px;margin:0 auto;}
+  .booking-cta-split .booking-single{margin:0 auto;text-align:center;}
+}
 .amanda-note{font-family:'Fraunces',serif;font-style:italic;font-size:16.5px;line-height:1.6;color:var(--ink);}
 .amanda-signoff{font-family:'Alex Brush',cursive;font-size:24px;color:var(--mocha);margin:4px 0 20px;}
 .booking-redirect{font-size:13px;padding-top:16px;border-top:1px solid var(--circle);}
