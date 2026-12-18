@@ -369,6 +369,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 @media (max-width:760px){
   .hero{background-image:none;display:block;min-height:0;aspect-ratio:auto;max-height:none;}
   .hero-about{background-image:none;}
+  .hero-about::before{display:none;}
   .hero-mobile-media{display:block;position:relative;}
   .hero-mobile-photo{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 10%;}
   .hero-caption-desktop{display:none;}
