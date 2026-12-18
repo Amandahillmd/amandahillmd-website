@@ -382,9 +382,9 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
   .hero-about .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 6vw 28px;}
   .hero-about .hero-copy{max-width:none;}
   .hero-about .eyebrow{color:rgba(255,255,255,0.9);}
-  .hero-about h1{color:#fff;}
-  .hero-about h1 em{color:#fff;}
-  .hero-about .rule{background:#fff;}
+  .hero-about h1{color:var(--white);}
+  .hero-about h1 em{color:var(--white);}
+  .hero-about .rule{background:var(--white);}
   .hero-about .hero-copy p{color:rgba(255,255,255,0.9)!important;}
   .hero-mobile-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(26,21,18,0) 30%, rgba(26,21,18,0.55) 58%, rgba(26,21,18,0.85) 100%);pointer-events:none;}
 }
