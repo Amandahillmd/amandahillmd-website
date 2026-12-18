@@ -370,7 +370,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
   .hero{background-image:none;display:block;min-height:0;aspect-ratio:auto;max-height:none;}
   .hero-about{background-image:none;}
   .hero-mobile-media{display:block;position:relative;}
-  .hero-mobile-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;}
+  .hero-mobile-photo{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 10%;}
   .hero-caption-desktop{display:none;}
   .hero-caption-mobile{display:block;position:absolute;right:16px;bottom:16px;padding:10px 14px;}
   .hero-caption-mobile .hero-caption-name{font-size:13px;}
