@@ -395,7 +395,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:
 /* NEWSLETTER */
 .newsletter{background:var(--offwhite);padding:88px 0;max-width:none;margin:0;border-radius:0;border-top:1px solid var(--circle);border-bottom:1px solid var(--circle);}
 .newsletter .nl-wrap{max-width:640px;margin:0 auto;text-align:left;padding:0 40px;}
-.nl-copy{display:flex;flex-direction:column;align-items:flex-start;}
+.nl-copy{display:flex;flex-direction:column;align-items:center;text-align:center;}
 .nl-copy .eyebrow{margin-bottom:18px;}
 .nl-copy h2{font-weight:500;font-size:clamp(22px,2.9vw,32px);line-height:1.35;margin:0 0 30px;color:var(--ink);max-width:30ch;}
 .nl-copy #nl-form-wrap{width:100%;max-width:480px;}
