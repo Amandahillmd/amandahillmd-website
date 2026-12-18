@@ -90,8 +90,8 @@ h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-0.01em;lin
 
 /* MY PHILOSOPHY */
 .philosophy{position:relative;padding:88px 0;background:var(--offwhite);max-width:none;margin:0;border-radius:0;text-align:center;overflow:hidden;}
-.philosophy::before{content:"";position:absolute;inset:0;background-image:url('../images/mission-values-bg.webp');background-size:cover;background-position:center;opacity:1;z-index:0;}
-.philosophy .wrap{position:relative;z-index:1;}
+#philosophy::before{content:"";position:absolute;inset:0;background-image:url('../images/mission-values-bg.webp');background-size:cover;background-position:center;opacity:1;z-index:0;}
+#philosophy .wrap{position:relative;z-index:1;}
 .philosophy-intro{background:rgba(250,247,243,0.9);border-radius:20px;padding:36px 40px;max-width:760px;margin:0 auto;box-shadow:0 10px 36px rgba(26,21,18,0.08);}
 .philosophy-item{background:rgba(250,247,243,0.92);border-radius:16px;padding:24px 26px;box-shadow:0 8px 26px rgba(26,21,18,0.07);}
 .philosophy-phrases-card{background:rgba(250,247,243,0.92);border-radius:20px;padding:40px 44px;box-shadow:0 10px 36px rgba(26,21,18,0.08);margin-top:48px;max-width:760px;margin-left:auto;margin-right:auto;}
