@@ -1,5 +1,6 @@
 // Shared blog post catalog. Add a new post here and it automatically
-// appears in the "More From the Blog" section on every other post page.
+// appears in the "More From the Blog" and "Continue Reading" sections
+// on every other post page.
 window.BLOG_POSTS = [
   {
     slug: "blog-hallmarks-of-aging",
@@ -7,6 +8,7 @@ window.BLOG_POSTS = [
     image: "/images/blog-hallmarks-hero.webp",
     imageAlt: "A cross-section of the skin, showing the structures that change as the hallmarks of aging progress",
     meta: "Longevity &amp; Healthspan &middot; 8 min read",
+    dateDisplay: "October 12, 2026",
     title: "The Hallmarks of Aging, Explained Simply",
     excerpt: "Twelve biological processes drive how you age. What's actually happening under your skin, and why treating the surface alone rarely works."
   },
@@ -16,6 +18,7 @@ window.BLOG_POSTS = [
     image: "/images/blog-epigenetic-clocks-hero.webp",
     imageAlt: "A DNA double helix with small methylation markers along the strand",
     meta: "Longevity &amp; Healthspan &middot; 6 min read",
+    dateDisplay: "November 3, 2026",
     title: "Epigenetic Clocks: Can You Really Measure Your Age?",
     excerpt: "Your birth certificate says one number. Your cells might say another. What these tests can tell you, and where the hype outruns the science."
   }
