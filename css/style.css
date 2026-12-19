@@ -787,6 +787,9 @@ body.nl-popup-lock{overflow:hidden;}
 .press-card-link{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--mocha-dark);text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;gap:4px;}
 .press-card-link span{text-decoration:none;}
 @media (max-width:860px){ .press-grid{grid-template-columns:1fr;} }
+/* Homepage press cards: two across, stacked on phones so they never push the page wider than the screen */
+.press-grid.press-grid-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px;}
+@media (max-width:640px){ .press-grid.press-grid-2{grid-template-columns:minmax(0,1fr);} }
 
 .resource-card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;cursor:pointer;background:var(--mocha);box-shadow:0 10px 30px rgba(26,21,18,0.1);transition:box-shadow 0.25s ease,transform 0.25s ease;}
 .resource-card:hover,.resource-card:focus-visible{box-shadow:0 16px 40px rgba(26,21,18,0.16);transform:translateY(-3px);}
