@@ -3,6 +3,16 @@
 // on every other post page.
 window.BLOG_POSTS = [
   {
+    slug: "blog-normal-labs-not-optimal",
+    url: "/blog-normal-labs-not-optimal/",
+    image: "/images/blog-normal-labs-hero.webp",
+    imageAlt: "A rack of blood sample tubes in a laboratory",
+    meta: "Longevity &amp; Healthspan &middot; 4 min read",
+    dateDisplay: "December 22, 2026",
+    title: "Your Labs Are “Normal.” So Why Don’t You Feel Like Yourself?",
+    excerpt: "“Normal” labs are not always optimal. What a lab range really means, four examples, and why the details matter."
+  },
+  {
     slug: "blog-hallmarks-of-aging",
     url: "/blog-hallmarks-of-aging/",
     image: "/images/blog-hallmarks-hero.webp",
