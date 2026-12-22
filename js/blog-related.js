@@ -1,11 +1,14 @@
 // Renders the "More From the Blog" strip on a blog post page,
-// pulling from the shared catalog in blog-posts-data.js and excluding
-// the post currently being viewed.
+// showing the latest post from the shared catalog in blog-posts-data.js
+// and excluding the post currently being viewed.
 (function(){
   var grid = document.getElementById('more-posts-grid');
   if(!grid || !window.BLOG_POSTS) return;
   var exclude = grid.getAttribute('data-exclude');
-  var posts = window.BLOG_POSTS.filter(function(p){ return p.slug !== exclude; });
+  // Only the most recently published post, not counting the current one.
+  var posts = window.BLOG_POSTS.filter(function(p){ return p.slug !== exclude; })
+    .sort(function(x, y){ return new Date(y.dateDisplay) - new Date(x.dateDisplay); })
+    .slice(0, 1);
   if(!posts.length){ grid.closest('.more-posts').style.display = 'none'; return; }
   grid.innerHTML = posts.map(function(p){
     return '<a href="' + p.url + '" class="blog-strip-item">' +
